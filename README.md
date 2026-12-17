@@ -4,22 +4,26 @@ A Bash-based Linux Server monitoring project
 
 ## Features 
 
-- Check hostname
-- Check uptime
-- Check current user
-- check disk usage
-- Display disk usage warning when it crosses a threshold
-- Display memory usage warning when it crosses a threshold
+- Check hostname and current user
+- Monitor CPU usage
+- Monitor RAM usage
+- Monitor disk Usage
+- Display uptime and load average
+- Generate server health reports
+- Display warnings when usage crosses configured thresholds
+- Automate monitoring using Cron
  
 ## Scripts
 
 - 'server_info.sh' - Display hostname, uptime, load average, and current user.
-- 'disk_check.sh' - Checks disk usage and displays a warning when usage is high.
-- 'memory_check.sh' - Checks memory usage and displays a warning is high.
+- 'disk_check.sh' - Checks disk usage.
+- 'memory_check.sh' - Checks memory usage.
+- 'scripts/monitor.sh'- Monitors CPU, RAM, disk and uptime and generates reports.
 
 ## Technologies
 
-- Linux
+- Linux (Ubuntu)
 - Bash
+- Cron
 - Git 
 - Github
